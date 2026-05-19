@@ -4,7 +4,7 @@
 # Generalized Linear Models with fixed effects grouping Use glmmboot (glmmML) With (In) R Software
 install.packages("glmmML")
 library("glmmML")
-# Estimate Panel cointegration tests - bivatiate case Use pedroni99 (pco) With (In) R Software
+# Estimate Generalized Linear Models with fixed effects grouping Use glmmboot (glmmML) With (In) R Software
 glmmboot = read.csv("https://raw.githubusercontent.com/timbulwidodostp/glmmboot/main/glmmboot/glmmboot.csv",sep = ";")
 glmmboot <- glmmboot(glmmboot ~ glmmboot_1 + glmmboot_2 + glmmboot_3, cluster = cluster, data = glmmboot, boot = 5000)
 summary(glmmboot)
